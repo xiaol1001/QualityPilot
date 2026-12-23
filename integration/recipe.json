@@ -1,0 +1,1190 @@
+{
+  "revision": "6763df82a11ccb9cfa8c1ffb5142099116750a58",
+  "tree_digest": "f34a11140eb8ec68705417529223dce36e52f41e182c8da52a15c1df688cd305",
+  "inputs": [
+    "README.md",
+    "backend/.python-version",
+    "backend/package/MANIFEST.in",
+    "backend/package/README.md",
+    "backend/package/pyproject.toml",
+    "backend/package/uv.lock",
+    "backend/package/yuxi/__init__.py",
+    "backend/package/yuxi/agents/__init__.py",
+    "backend/package/yuxi/agents/backends/__init__.py",
+    "backend/package/yuxi/agents/backends/composite.py",
+    "backend/package/yuxi/agents/backends/knowledge_base_backend.py",
+    "backend/package/yuxi/agents/backends/sandbox/__init__.py",
+    "backend/package/yuxi/agents/backends/sandbox/backend.py",
+    "backend/package/yuxi/agents/backends/sandbox/paths.py",
+    "backend/package/yuxi/agents/backends/sandbox/provider.py",
+    "backend/package/yuxi/agents/backends/sandbox/provisioner_client.py",
+    "backend/package/yuxi/agents/backends/skills_backend.py",
+    "backend/package/yuxi/agents/base.py",
+    "backend/package/yuxi/agents/buildin/__init__.py",
+    "backend/package/yuxi/agents/buildin/chatbot/__init__.py",
+    "backend/package/yuxi/agents/buildin/chatbot/context.py",
+    "backend/package/yuxi/agents/buildin/chatbot/graph.py",
+    "backend/package/yuxi/agents/buildin/chatbot/prompt.py",
+    "backend/package/yuxi/agents/buildin/chatbot/state.py",
+    "backend/package/yuxi/agents/buildin/subagent/__init__.py",
+    "backend/package/yuxi/agents/buildin/subagent/context.py",
+    "backend/package/yuxi/agents/buildin/subagent/graph.py",
+    "backend/package/yuxi/agents/context.py",
+    "backend/package/yuxi/agents/mcp/__init__.py",
+    "backend/package/yuxi/agents/mcp/repository.py",
+    "backend/package/yuxi/agents/mcp/service.py",
+    "backend/package/yuxi/agents/middlewares/__init__.py",
+    "backend/package/yuxi/agents/middlewares/attachment.py",
+    "backend/package/yuxi/agents/middlewares/context.py",
+    "backend/package/yuxi/agents/middlewares/dynamic_tool.py",
+    "backend/package/yuxi/agents/middlewares/skills.py",
+    "backend/package/yuxi/agents/middlewares/subagent_task.py",
+    "backend/package/yuxi/agents/middlewares/summary.py",
+    "backend/package/yuxi/agents/middlewares/token_usage.py",
+    "backend/package/yuxi/agents/models.py",
+    "backend/package/yuxi/agents/skills/__init__.py",
+    "backend/package/yuxi/agents/skills/buildin/__init__.py",
+    "backend/package/yuxi/agents/skills/buildin/deep-research/SKILL.md",
+    "backend/package/yuxi/agents/skills/buildin/image-gen/SKILL.md",
+    "backend/package/yuxi/agents/skills/buildin/knowledge-base/SKILL.md",
+    "backend/package/yuxi/agents/skills/buildin/mysql-reporter/SKILL.md",
+    "backend/package/yuxi/agents/skills/buildin/mysql-reporter/scripts/describe_table.py",
+    "backend/package/yuxi/agents/skills/buildin/mysql-reporter/scripts/list_tables.py",
+    "backend/package/yuxi/agents/skills/buildin/mysql-reporter/scripts/query.py",
+    "backend/package/yuxi/agents/skills/remote_install.py",
+    "backend/package/yuxi/agents/skills/repository.py",
+    "backend/package/yuxi/agents/skills/service.py",
+    "backend/package/yuxi/agents/state.py",
+    "backend/package/yuxi/agents/toolkits/__init__.py",
+    "backend/package/yuxi/agents/toolkits/buildin/__init__.py",
+    "backend/package/yuxi/agents/toolkits/buildin/install_skill.py",
+    "backend/package/yuxi/agents/toolkits/buildin/tools.py",
+    "backend/package/yuxi/agents/toolkits/debug/__init__.py",
+    "backend/package/yuxi/agents/toolkits/debug/tools.py",
+    "backend/package/yuxi/agents/toolkits/kbs/__init__.py",
+    "backend/package/yuxi/agents/toolkits/kbs/tools.py",
+    "backend/package/yuxi/agents/toolkits/registry.py",
+    "backend/package/yuxi/agents/toolkits/service.py",
+    "backend/package/yuxi/agents/toolkits/utils.py",
+    "backend/package/yuxi/config/__init__.py",
+    "backend/package/yuxi/config/app.py",
+    "backend/package/yuxi/config/cache.py",
+    "backend/package/yuxi/config/static/bad_keywords.txt",
+    "backend/package/yuxi/config/static/info.template.yaml",
+    "backend/package/yuxi/config/user.py",
+    "backend/package/yuxi/knowledge/__init__.py",
+    "backend/package/yuxi/knowledge/base.py",
+    "backend/package/yuxi/knowledge/chunking/__init__.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/__init__.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/dispatcher.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/nlp.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/parsers/__init__.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/parsers/book.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/parsers/general.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/parsers/laws.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/parsers/qa.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/parsers/semantic.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/parsers/separator.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/presets.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/utils/md_parser_utils.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/utils/semantic_utils.py",
+    "backend/package/yuxi/knowledge/chunking/ragflow_like/utils/table_utils.py",
+    "backend/package/yuxi/knowledge/eval/__init__.py",
+    "backend/package/yuxi/knowledge/eval/benchmark_generation.py",
+    "backend/package/yuxi/knowledge/eval/evaluator.py",
+    "backend/package/yuxi/knowledge/eval/metrics.py",
+    "backend/package/yuxi/knowledge/eval/service.py",
+    "backend/package/yuxi/knowledge/factory.py",
+    "backend/package/yuxi/knowledge/graphs/__init__.py",
+    "backend/package/yuxi/knowledge/graphs/extractors/__init__.py",
+    "backend/package/yuxi/knowledge/graphs/extractors/base.py",
+    "backend/package/yuxi/knowledge/graphs/extractors/factory.py",
+    "backend/package/yuxi/knowledge/graphs/extractors/llm.py",
+    "backend/package/yuxi/knowledge/graphs/graph_utils.py",
+    "backend/package/yuxi/knowledge/graphs/milvus_graph_service.py",
+    "backend/package/yuxi/knowledge/graphs/milvus_graph_vector_store.py",
+    "backend/package/yuxi/knowledge/implementations/__init__.py",
+    "backend/package/yuxi/knowledge/implementations/dify.py",
+    "backend/package/yuxi/knowledge/implementations/milvus.py",
+    "backend/package/yuxi/knowledge/implementations/notion.py",
+    "backend/package/yuxi/knowledge/implementations/read_only_connectors.py",
+    "backend/package/yuxi/knowledge/manager.py",
+    "backend/package/yuxi/knowledge/parser/__init__.py",
+    "backend/package/yuxi/knowledge/parser/base.py",
+    "backend/package/yuxi/knowledge/parser/deepseek_ocr.py",
+    "backend/package/yuxi/knowledge/parser/factory.py",
+    "backend/package/yuxi/knowledge/parser/mineru.py",
+    "backend/package/yuxi/knowledge/parser/mineru_official.py",
+    "backend/package/yuxi/knowledge/parser/paddleocr_api.py",
+    "backend/package/yuxi/knowledge/parser/pp_structure_v3.py",
+    "backend/package/yuxi/knowledge/parser/rapid_ocr.py",
+    "backend/package/yuxi/knowledge/parser/unified.py",
+    "backend/package/yuxi/knowledge/parser/zip_utils.py",
+    "backend/package/yuxi/knowledge/schemas.py",
+    "backend/package/yuxi/knowledge/utils/__init__.py",
+    "backend/package/yuxi/knowledge/utils/kb_utils.py",
+    "backend/package/yuxi/knowledge/utils/mindmap_utils.py",
+    "backend/package/yuxi/knowledge/utils/sample_question_utils.py",
+    "backend/package/yuxi/knowledge/utils/url_fetcher.py",
+    "backend/package/yuxi/knowledge/utils/url_validator.py",
+    "backend/package/yuxi/main.py",
+    "backend/package/yuxi/models/__init__.py",
+    "backend/package/yuxi/models/chat.py",
+    "backend/package/yuxi/models/embed.py",
+    "backend/package/yuxi/models/providers/__init__.py",
+    "backend/package/yuxi/models/providers/builtin.py",
+    "backend/package/yuxi/models/providers/cache.py",
+    "backend/package/yuxi/models/providers/repository.py",
+    "backend/package/yuxi/models/providers/service.py",
+    "backend/package/yuxi/models/rerank.py",
+    "backend/package/yuxi/repositories/__init__.py",
+    "backend/package/yuxi/repositories/agent_repository.py",
+    "backend/package/yuxi/repositories/agent_run_repository.py",
+    "backend/package/yuxi/repositories/conversation_repository.py",
+    "backend/package/yuxi/repositories/department_repository.py",
+    "backend/package/yuxi/repositories/evaluation_repository.py",
+    "backend/package/yuxi/repositories/knowledge_base_repository.py",
+    "backend/package/yuxi/repositories/knowledge_chunk_repository.py",
+    "backend/package/yuxi/repositories/knowledge_file_repository.py",
+    "backend/package/yuxi/repositories/knowledge_graph_repository.py",
+    "backend/package/yuxi/repositories/message_feedback_repository.py",
+    "backend/package/yuxi/repositories/subagent_thread_repository.py",
+    "backend/package/yuxi/repositories/task_repository.py",
+    "backend/package/yuxi/repositories/user_repository.py",
+    "backend/package/yuxi/services/agent_invocation_service.py",
+    "backend/package/yuxi/services/agent_run_service.py",
+    "backend/package/yuxi/services/agent_runtime_service.py",
+    "backend/package/yuxi/services/auth_service.py",
+    "backend/package/yuxi/services/chat_service.py",
+    "backend/package/yuxi/services/conversation_service.py",
+    "backend/package/yuxi/services/feedback_service.py",
+    "backend/package/yuxi/services/file_preview.py",
+    "backend/package/yuxi/services/input_message_service.py",
+    "backend/package/yuxi/services/langfuse_service.py",
+    "backend/package/yuxi/services/mention_search_service.py",
+    "backend/package/yuxi/services/oidc_service.py",
+    "backend/package/yuxi/services/operation_log_service.py",
+    "backend/package/yuxi/services/run_queue_service.py",
+    "backend/package/yuxi/services/run_worker.py",
+    "backend/package/yuxi/services/subagent_run_service.py",
+    "backend/package/yuxi/services/task_service.py",
+    "backend/package/yuxi/services/thread_files_service.py",
+    "backend/package/yuxi/services/user_identity_service.py",
+    "backend/package/yuxi/services/viewer_filesystem_service.py",
+    "backend/package/yuxi/services/workspace_service.py",
+    "backend/package/yuxi/storage/minio/__init__.py",
+    "backend/package/yuxi/storage/minio/client.py",
+    "backend/package/yuxi/storage/minio/utils.py",
+    "backend/package/yuxi/storage/neo4j/__init__.py",
+    "backend/package/yuxi/storage/neo4j/manager.py",
+    "backend/package/yuxi/storage/postgres/manager.py",
+    "backend/package/yuxi/storage/postgres/models_business.py",
+    "backend/package/yuxi/storage/postgres/models_knowledge.py",
+    "backend/package/yuxi/storage/redis/__init__.py",
+    "backend/package/yuxi/storage/redis/manager.py",
+    "backend/package/yuxi/utils/__init__.py",
+    "backend/package/yuxi/utils/auth_utils.py",
+    "backend/package/yuxi/utils/datetime_utils.py",
+    "backend/package/yuxi/utils/guard.py",
+    "backend/package/yuxi/utils/hash_utils.py",
+    "backend/package/yuxi/utils/image_processor.py",
+    "backend/package/yuxi/utils/logging_config.py",
+    "backend/package/yuxi/utils/paths.py",
+    "backend/package/yuxi/utils/question_utils.py",
+    "backend/package/yuxi/utils/share_config.py",
+    "backend/package/yuxi/utils/singleton.py",
+    "backend/package/yuxi/utils/thread_utils.py",
+    "backend/package/yuxi/utils/upload_utils.py",
+    "backend/pyproject.toml",
+    "backend/server/main.py",
+    "backend/server/routers/__init__.py",
+    "backend/server/routers/agent_invocation_router.py",
+    "backend/server/routers/agent_router.py",
+    "backend/server/routers/auth_dept_router.py",
+    "backend/server/routers/auth_router.py",
+    "backend/server/routers/chat_router.py",
+    "backend/server/routers/dashboard_router.py",
+    "backend/server/routers/filesystem_router.py",
+    "backend/server/routers/graph_router.py",
+    "backend/server/routers/knowledge_eval_router.py",
+    "backend/server/routers/knowledge_router.py",
+    "backend/server/routers/mcp_router.py",
+    "backend/server/routers/mention_router.py",
+    "backend/server/routers/model_provider_router.py",
+    "backend/server/routers/skill_router.py",
+    "backend/server/routers/system_router.py",
+    "backend/server/routers/system_task_router.py",
+    "backend/server/routers/tool_router.py",
+    "backend/server/routers/user_router.py",
+    "backend/server/routers/workspace_router.py",
+    "backend/server/utils/__init__.py",
+    "backend/server/utils/access_log_middleware.py",
+    "backend/server/utils/auth_middleware.py",
+    "backend/server/utils/common_utils.py",
+    "backend/server/utils/lifespan.py",
+    "backend/server/worker_main.py",
+    "backend/uv.lock",
+    "docker-compose.yml",
+    "docker/PP-StructureV3.yaml",
+    "docker/api.Dockerfile",
+    "docker/mineru.Dockerfile",
+    "docker/nginx/default.conf",
+    "docker/nginx/nginx.conf",
+    "docker/paddlex.Dockerfile",
+    "docker/sandbox_provisioner/Dockerfile",
+    "docker/sandbox_provisioner/app.py",
+    "docker/sandbox_provisioner/requirements.txt",
+    "docker/web.Dockerfile",
+    "packages/yuxi-cli/README.md",
+    "packages/yuxi-cli/pyproject.toml",
+    "packages/yuxi-cli/src/yuxi_cli/__init__.py",
+    "packages/yuxi-cli/src/yuxi_cli/__main__.py",
+    "packages/yuxi-cli/src/yuxi_cli/agent_eval.py",
+    "packages/yuxi-cli/src/yuxi_cli/client.py",
+    "packages/yuxi-cli/src/yuxi_cli/commands.py",
+    "packages/yuxi-cli/src/yuxi_cli/config.py",
+    "packages/yuxi-cli/src/yuxi_cli/discovery.py",
+    "packages/yuxi-cli/src/yuxi_cli/kb_upload.py",
+    "packages/yuxi-cli/src/yuxi_cli/main.py",
+    "packages/yuxi-cli/uv.lock",
+    "web/.gitignore",
+    "web/.prettierrc.json",
+    "web/eslint.config.js",
+    "web/index.html",
+    "web/package.json",
+    "web/pnpm-lock.yaml",
+    "web/public/avatar.jpg",
+    "web/public/favicon.svg",
+    "web/public/login-bg.jpg",
+    "web/public/protocols/privacy-policy.template.html",
+    "web/public/protocols/user-agreement.template.html",
+    "web/src/App.vue",
+    "web/src/apis/agent_api.js",
+    "web/src/apis/agent_env_api.js",
+    "web/src/apis/apikey_api.js",
+    "web/src/apis/auth_api.js",
+    "web/src/apis/base.js",
+    "web/src/apis/dashboard_api.js",
+    "web/src/apis/department_api.js",
+    "web/src/apis/graph_api.js",
+    "web/src/apis/index.js",
+    "web/src/apis/knowledge_api.js",
+    "web/src/apis/mcp_api.js",
+    "web/src/apis/mention_api.js",
+    "web/src/apis/skill_api.js",
+    "web/src/apis/system_api.js",
+    "web/src/apis/tasker.js",
+    "web/src/apis/tool_api.js",
+    "web/src/apis/user_api.js",
+    "web/src/apis/user_config_api.js",
+    "web/src/apis/viewer_filesystem.js",
+    "web/src/apis/workspace_api.js",
+    "web/src/assets/css/animations.less",
+    "web/src/assets/css/base.css",
+    "web/src/assets/css/base.dark.css",
+    "web/src/assets/css/code-highlight.less",
+    "web/src/assets/css/dashboard.css",
+    "web/src/assets/css/extension-detail.less",
+    "web/src/assets/css/extensions.less",
+    "web/src/assets/css/main.css",
+    "web/src/assets/css/model-selector-common.less",
+    "web/src/assets/css/shorts.css",
+    "web/src/assets/css/sigma.css",
+    "web/src/assets/defaults/agent.png",
+    "web/src/assets/icons/files/archive.svg",
+    "web/src/assets/icons/files/audio.svg",
+    "web/src/assets/icons/files/cad.svg",
+    "web/src/assets/icons/files/code.svg",
+    "web/src/assets/icons/files/file.svg",
+    "web/src/assets/icons/files/folder-agent.svg",
+    "web/src/assets/icons/files/folder-enterprise.svg",
+    "web/src/assets/icons/files/folder-favorite.svg",
+    "web/src/assets/icons/files/folder-knowledge.svg",
+    "web/src/assets/icons/files/folder-personal.svg",
+    "web/src/assets/icons/files/folder-trash.svg",
+    "web/src/assets/icons/files/folder.svg",
+    "web/src/assets/icons/files/image.svg",
+    "web/src/assets/icons/files/markdown.svg",
+    "web/src/assets/icons/files/pdf.svg",
+    "web/src/assets/icons/files/ppt.svg",
+    "web/src/assets/icons/files/psd.svg",
+    "web/src/assets/icons/files/python.svg",
+    "web/src/assets/icons/files/spreadsheet.svg",
+    "web/src/assets/icons/files/text.svg",
+    "web/src/assets/icons/files/video.svg",
+    "web/src/assets/icons/files/web.svg",
+    "web/src/assets/icons/files/word.svg",
+    "web/src/assets/icons/sidebar_left.svg",
+    "web/src/assets/icons/sidebar_right.svg",
+    "web/src/components/AccountSettingsComponent.vue",
+    "web/src/components/AgentArtifactsCard.vue",
+    "web/src/components/AgentChatComponent.vue",
+    "web/src/components/AgentEnvSettingsCard.vue",
+    "web/src/components/AgentFilePreview.vue",
+    "web/src/components/AgentInputArea.vue",
+    "web/src/components/AgentMessageComponent.vue",
+    "web/src/components/AgentPanel.vue",
+    "web/src/components/AgentRuntimeConfigForm.vue",
+    "web/src/components/AiTextarea.vue",
+    "web/src/components/ApiKeyManagementComponent.vue",
+    "web/src/components/AttachmentOptionsComponent.vue",
+    "web/src/components/AttachmentTmpUploadModal.vue",
+    "web/src/components/BasicSettingsSection.vue",
+    "web/src/components/ChunkParamsConfig.vue",
+    "web/src/components/ConversationNavSection.vue",
+    "web/src/components/ConversationSearchModal.vue",
+    "web/src/components/DebugComponent.vue",
+    "web/src/components/DepartmentManagementComponent.vue",
+    "web/src/components/EmbeddingModelSelector.vue",
+    "web/src/components/EvaluationBenchmarks.vue",
+    "web/src/components/FileDetailModal.vue",
+    "web/src/components/FileTable.vue",
+    "web/src/components/FileTreeComponent.vue",
+    "web/src/components/FileUploadModal.vue",
+    "web/src/components/GraphCanvas.vue",
+    "web/src/components/GraphDetailPanel.vue",
+    "web/src/components/HeaderComponent.vue",
+    "web/src/components/HumanApprovalModal.vue",
+    "web/src/components/ImagePreviewComponent.vue",
+    "web/src/components/KnowledgeGraphSection.vue",
+    "web/src/components/KnowledgeSourceSection.vue",
+    "web/src/components/LoadingComponent.vue",
+    "web/src/components/MarkdownContentViewer.vue",
+    "web/src/components/McpEnvEditor.vue",
+    "web/src/components/MessageInputComponent.vue",
+    "web/src/components/MindMapSection.vue",
+    "web/src/components/ModelSelectorComponent.vue",
+    "web/src/components/QuerySection.vue",
+    "web/src/components/RAGEvaluationTab.vue",
+    "web/src/components/RefsComponent.vue",
+    "web/src/components/RerankModelSelector.vue",
+    "web/src/components/SearchConfigModal.vue",
+    "web/src/components/SearchConfigPanel.vue",
+    "web/src/components/SettingsModal.vue",
+    "web/src/components/ShareConfigForm.vue",
+    "web/src/components/StatusBar.vue",
+    "web/src/components/SubagentThreadModal.vue",
+    "web/src/components/TaskCenterDrawer.vue",
+    "web/src/components/ThemeToggle.vue",
+    "web/src/components/ThreadMessageList.vue",
+    "web/src/components/ToolCallingResult/BaseToolCall.vue",
+    "web/src/components/ToolCallingResult/ToolCallRenderer.vue",
+    "web/src/components/ToolCallingResult/index.js",
+    "web/src/components/ToolCallingResult/toolRegistry.js",
+    "web/src/components/ToolCallingResult/tools/AskUserQuestionTool.vue",
+    "web/src/components/ToolCallingResult/tools/CalculatorTool.vue",
+    "web/src/components/ToolCallingResult/tools/ChartTool.vue",
+    "web/src/components/ToolCallingResult/tools/EditFileTool.vue",
+    "web/src/components/ToolCallingResult/tools/ExecuteTool.vue",
+    "web/src/components/ToolCallingResult/tools/FindKbDocumentTool.vue",
+    "web/src/components/ToolCallingResult/tools/GetMindmapTool.vue",
+    "web/src/components/ToolCallingResult/tools/GlobTool.vue",
+    "web/src/components/ToolCallingResult/tools/GrepTool.vue",
+    "web/src/components/ToolCallingResult/tools/ImageTool.vue",
+    "web/src/components/ToolCallingResult/tools/KbDocumentPreview.vue",
+    "web/src/components/ToolCallingResult/tools/ListDirectoryTool.vue",
+    "web/src/components/ToolCallingResult/tools/ListKbsTool.vue",
+    "web/src/components/ToolCallingResult/tools/MysqlDescribeTableTool.vue",
+    "web/src/components/ToolCallingResult/tools/MysqlListTablesTool.vue",
+    "web/src/components/ToolCallingResult/tools/MysqlQueryTool.vue",
+    "web/src/components/ToolCallingResult/tools/OcrParseFileTool.vue",
+    "web/src/components/ToolCallingResult/tools/OpenKbDocumentTool.vue",
+    "web/src/components/ToolCallingResult/tools/QueryKbTool.vue",
+    "web/src/components/ToolCallingResult/tools/ReadFileTool.vue",
+    "web/src/components/ToolCallingResult/tools/SearchFileContentTool.vue",
+    "web/src/components/ToolCallingResult/tools/SearchFileTool.vue",
+    "web/src/components/ToolCallingResult/tools/SubagentLifecycleTool.vue",
+    "web/src/components/ToolCallingResult/tools/TaskTool.vue",
+    "web/src/components/ToolCallingResult/tools/TodoListTool.vue",
+    "web/src/components/ToolCallingResult/tools/WebSearchTool.vue",
+    "web/src/components/ToolCallingResult/tools/WriteFileTool.vue",
+    "web/src/components/ToolCallsGroupComponent.vue",
+    "web/src/components/UserConfigSettingsCard.vue",
+    "web/src/components/UserInfoComponent.vue",
+    "web/src/components/UserManagementComponent.vue",
+    "web/src/components/ViewSwitchHeader.vue",
+    "web/src/components/WebSearchSourceSection.vue",
+    "web/src/components/common/FallbackAvatar.vue",
+    "web/src/components/common/FileBrowserTable.vue",
+    "web/src/components/common/FileTypeIcon.vue",
+    "web/src/components/common/MarkdownPreview.vue",
+    "web/src/components/common/MentionTextRenderer.vue",
+    "web/src/components/dashboard/AgentStatsComponent.vue",
+    "web/src/components/dashboard/CallStatsComponent.vue",
+    "web/src/components/dashboard/FeedbackModalComponent.vue",
+    "web/src/components/dashboard/KnowledgeStatsComponent.vue",
+    "web/src/components/dashboard/StatsOverviewComponent.vue",
+    "web/src/components/dashboard/ToolStatsComponent.vue",
+    "web/src/components/dashboard/UserStatsComponent.vue",
+    "web/src/components/extensions/ExtensionCardGrid.vue",
+    "web/src/components/extensions/ExtensionDetailLayout.vue",
+    "web/src/components/extensions/ExtensionToolbar.vue",
+    "web/src/components/extensions/McpCardList.vue",
+    "web/src/components/extensions/McpDetailView.vue",
+    "web/src/components/extensions/McpFormModal.vue",
+    "web/src/components/extensions/SkillCardList.vue",
+    "web/src/components/extensions/SkillDetailView.vue",
+    "web/src/components/extensions/ToolsCardList.vue",
+    "web/src/components/modals/BenchmarkGenerateModal.vue",
+    "web/src/components/modals/BenchmarkUploadModal.vue",
+    "web/src/components/model-management/AgentEditModal.vue",
+    "web/src/components/model-management/AgentManagePanel.vue",
+    "web/src/components/model-management/ModelProviderManagePanel.vue",
+    "web/src/components/shared/InfoCard.vue",
+    "web/src/components/shared/PageHeader.vue",
+    "web/src/components/shared/PageShoulder.vue",
+    "web/src/components/shared/ResourceEmptyState.vue",
+    "web/src/components/sources/KbChunkDetailModal.vue",
+    "web/src/components/sources/KbResultGroupedList.vue",
+    "web/src/components/sources/WebSearchResultList.vue",
+    "web/src/components/workspace/WorkspaceFileList.vue",
+    "web/src/components/workspace/WorkspacePreviewPane.vue",
+    "web/src/components/workspace/WorkspaceSidebar.vue",
+    "web/src/composables/useAgentMentionConfig.js",
+    "web/src/composables/useAgentRunStream.js",
+    "web/src/composables/useAgentStreamHandler.js",
+    "web/src/composables/useAgentThreadState.js",
+    "web/src/composables/useApproval.js",
+    "web/src/composables/useChunkPresetOptions.js",
+    "web/src/composables/useGraph.js",
+    "web/src/composables/useMention.js",
+    "web/src/composables/useModelStatus.js",
+    "web/src/composables/useStreamSmoother.js",
+    "web/src/layouts/AppLayout.vue",
+    "web/src/layouts/BlankLayout.vue",
+    "web/src/main.js",
+    "web/src/router/index.js",
+    "web/src/stores/agent.js",
+    "web/src/stores/chatThreads.js",
+    "web/src/stores/chatUI.js",
+    "web/src/stores/config.js",
+    "web/src/stores/database.js",
+    "web/src/stores/info.js",
+    "web/src/stores/tasker.js",
+    "web/src/stores/theme.js",
+    "web/src/stores/user.js",
+    "web/src/utils/__tests__/htmlPreviewRenderer.test.js",
+    "web/src/utils/__tests__/messageProcessor.spec.js",
+    "web/src/utils/__tests__/pixelAvatar.test.js",
+    "web/src/utils/__tests__/runStreamResume.test.js",
+    "web/src/utils/__tests__/subagentThread.test.js",
+    "web/src/utils/__tests__/svgRenderer.test.js",
+    "web/src/utils/agentConfigUtils.js",
+    "web/src/utils/agentPanelAutoOpen.js",
+    "web/src/utils/agentValidator.js",
+    "web/src/utils/chartColors.js",
+    "web/src/utils/chunkUtils.js",
+    "web/src/utils/errorHandler.js",
+    "web/src/utils/extensionDisplayName.js",
+    "web/src/utils/file_icon.js",
+    "web/src/utils/file_preview.js",
+    "web/src/utils/file_utils.js",
+    "web/src/utils/html.js",
+    "web/src/utils/htmlPreviewRenderer.js",
+    "web/src/utils/kb_utils.js",
+    "web/src/utils/knowledge_file_policy.js",
+    "web/src/utils/markdown_preview.js",
+    "web/src/utils/mention_icon_utils.js",
+    "web/src/utils/mention_utils.js",
+    "web/src/utils/messageGrouping.js",
+    "web/src/utils/messageProcessor.js",
+    "web/src/utils/modelIcon.js",
+    "web/src/utils/multimodal_image_upload.js",
+    "web/src/utils/oidcAutoStart.js",
+    "web/src/utils/pixelAvatar.js",
+    "web/src/utils/questionUtils.js",
+    "web/src/utils/runStreamResume.js",
+    "web/src/utils/scrollController.js",
+    "web/src/utils/subagentThread.js",
+    "web/src/utils/svgRenderer.js",
+    "web/src/utils/time.js",
+    "web/src/utils/upload_limits.js",
+    "web/src/views/AgentView.vue",
+    "web/src/views/CLIAuthAuthorizeView.vue",
+    "web/src/views/DashboardView.vue",
+    "web/src/views/DataBaseInfoView.vue",
+    "web/src/views/DataBaseView.vue",
+    "web/src/views/EmptyView.vue",
+    "web/src/views/ExtensionsView.vue",
+    "web/src/views/LoginView.vue",
+    "web/src/views/ModelManageView.vue",
+    "web/src/views/OIDCCallbackView.vue",
+    "web/src/views/WorkspaceView.vue",
+    "web/vite.config.js"
+  ],
+  "additions": [
+    ".dockerignore",
+    ".env.example",
+    ".gitattributes",
+    ".gitignore",
+    "Makefile",
+    "NOTICE.md",
+    "SECURITY.md",
+    "backend/package/yuxi/knowledge/quality_review.py",
+    "backend/package/yuxi/qualitypilot/__init__.py",
+    "backend/package/yuxi/qualitypilot/data/QF_AX100S_D017_R01.md",
+    "backend/package/yuxi/qualitypilot/data/QF_AX100_D017_R01.md",
+    "backend/package/yuxi/qualitypilot/data/QF_AX100_D017_R02.md",
+    "backend/package/yuxi/qualitypilot/data/QF_AX100_D071_R01.md",
+    "backend/package/yuxi/qualitypilot/data/catalog.json",
+    "backend/package/yuxi/qualitypilot/data/review_cases.jsonl",
+    "backend/package/yuxi/qualitypilot/domain.py",
+    "backend/package/yuxi/qualitypilot/service.py",
+    "backend/package/yuxi/qualitypilot/tool.py",
+    "backend/server/routers/qualitypilot_router.py",
+    "demo/index.html",
+    "docker/sandbox_provisioner/.dockerignore",
+    "docs/REVIEW.md",
+    "docs/WINDOWS.md",
+    "scripts/init_local.py",
+    "scripts/quality_replay.py",
+    "tests/test_quality_review.py",
+    "tests/test_qualitypilot.py",
+    "web/src/githubProfile.js",
+    "web/src/qualityPilot/ReviewChat.vue",
+    "web/src/qualityPilot/mark.svg",
+    "web/src/qualityPilot/theme.css",
+    "web/src/views/HomeView.vue",
+    "web/src/views/QualityPilotView.vue"
+  ],
+  "edits": {
+    "backend/package/yuxi/agents/toolkits/__init__.py": [
+      [
+        6,
+        6,
+        "from yuxi.qualitypilot import tool as _qualitypilot_tool  # noqa: F401\n"
+      ]
+    ],
+    "backend/package/yuxi/storage/minio/client.py": [
+      [
+        56,
+        58,
+        "        self.access_key = os.environ[\"MINIO_ACCESS_KEY\"]\n        self.secret_key = os.environ[\"MINIO_SECRET_KEY\"]\n"
+      ]
+    ],
+    "backend/package/yuxi/storage/neo4j/manager.py": [
+      [
+        51,
+        52,
+        "        password = os.environ[\"NEO4J_PASSWORD\"]\n"
+      ]
+    ],
+    "backend/package/yuxi/storage/postgres/manager.py": [
+      [
+        76,
+        78,
+        ""
+      ],
+      [
+        88,
+        89,
+        "            logger.info(\"PostgreSQL manager initialized for knowledge base\")\n"
+      ],
+      [
+        90,
+        91,
+        "            logger.error(f\"Failed to initialize PostgreSQL manager ({type(e).__name__})\")\n"
+      ]
+    ],
+    "backend/package/yuxi/utils/auth_utils.py": [
+      [
+        15,
+        16,
+        ""
+      ],
+      [
+        38,
+        40,
+        "    if len(secret_key) < 32:\n        raise ValueError(\"JWT_SECRET_KEY 至少需要 32 个字符，请使用随机生成的密钥\")\n"
+      ]
+    ],
+    "backend/server/routers/__init__.py": [
+      [
+        50,
+        50,
+        "    from server.routers.qualitypilot_router import qualitypilot\n    router.include_router(qualitypilot)\n"
+      ]
+    ],
+    "docker/sandbox_provisioner/app.py": [
+      [
+        314,
+        316,
+        "        if self._network:\n            sandbox_url = f\"http://{self._container_name(sandbox_id)}:{self._container_port}\"\n        else:\n            host_port = self._host_port_for(container)\n            sandbox_url = self._sandbox_url(host_port) if host_port is not None else \"\"\n"
+      ],
+      [
+        380,
+        381,
+        "                            raise RuntimeError(f\"sandbox {sandbox_id} has no reachable address\")\n"
+      ],
+      [
+        420,
+        421,
+        ""
+      ],
+      [
+        428,
+        428,
+        "            else:\n                raise RuntimeError(\"Set DOCKER_NETWORK for the local sandbox\")\n"
+      ],
+      [
+        437,
+        438,
+        "                raise RuntimeError(f\"sandbox {sandbox_id} has no reachable address\")\n"
+      ]
+    ],
+    "docker-compose.yml": [
+      [
+        1,
+        1,
+        "  JWT_SECRET_KEY: ${JWT_SECRET_KEY:?run init_local.py}\n  YUXI_INSTANCE_ID: ${YUXI_INSTANCE_ID:?run init_local.py}\n  MINIO_ACCESS_KEY: ${MINIO_ACCESS_KEY:?run init_local.py}\n  MINIO_SECRET_KEY: ${MINIO_SECRET_KEY:?run init_local.py}\n"
+      ],
+      [
+        6,
+        7,
+        "  POSTGRES_URL: postgresql+asyncpg://${POSTGRES_USER:?run init_local.py}:${POSTGRES_PASSWORD:?run init_local.py}@postgres:5432/${POSTGRES_DB:-yuxi}\n"
+      ],
+      [
+        10,
+        11,
+        "  NEO4J_PASSWORD: ${NEO4J_PASSWORD:?run init_local.py}\n"
+      ],
+      [
+        41,
+        43,
+        "    image: qualitypilot-local-api:${YUXI_VERSION:-0.7.1.beta1}\n"
+      ],
+      [
+        49,
+        51,
+        ""
+      ],
+      [
+        52,
+        54,
+        "      - ./.env:/app/.env:ro\n"
+      ],
+      [
+        56,
+        57,
+        "      - \"127.0.0.1:5050:5050\"\n"
+      ],
+      [
+        89,
+        91,
+        "    image: qualitypilot-local-api:${YUXI_VERSION:-0.7.1.beta1}\n"
+      ],
+      [
+        97,
+        99,
+        ""
+      ],
+      [
+        100,
+        101,
+        "      - ./.env:/app/.env:ro\n"
+      ],
+      [
+        103,
+        104,
+        ""
+      ],
+      [
+        128,
+        130,
+        "    image: qualitypilot-local-sandbox-provisioner:${YUXI_VERSION:-0.7.1.beta1}\n"
+      ],
+      [
+        133,
+        134,
+        ""
+      ],
+      [
+        135,
+        137,
+        ""
+      ],
+      [
+        156,
+        157,
+        "      - DOCKER_NETWORK=${SANDBOX_DOCKER_NETWORK:-qualitypilot_app-network}\n"
+      ],
+      [
+        158,
+        159,
+        "      - DOCKER_SANDBOX_PREFIX=${SANDBOX_DOCKER_SANDBOX_PREFIX:-qualitypilot-sandbox}\n"
+      ],
+      [
+        182,
+        184,
+        "    image: qualitypilot-local-web:${YUXI_VERSION:-0.7.1.beta1}\n"
+      ],
+      [
+        190,
+        191,
+        "      - \"127.0.0.1:5173:5173\"\n"
+      ],
+      [
+        206,
+        210,
+        ""
+      ],
+      [
+        214,
+        215,
+        "      test: [\"CMD-SHELL\", \"cypher-shell -a bolt://localhost:7687 -u ${NEO4J_USERNAME:-neo4j} -p ${NEO4J_PASSWORD:?run init_local.py} 'RETURN 1;' >/dev/null || exit 1\"]\n"
+      ],
+      [
+        220,
+        221,
+        "      - NEO4J_AUTH=${NEO4J_USERNAME:-neo4j}/${NEO4J_PASSWORD:?run init_local.py}\n"
+      ],
+      [
+        230,
+        231,
+        ""
+      ],
+      [
+        251,
+        253,
+        "    image: milvusdb/minio:RELEASE.2024-12-18T13-15-44Z\n"
+      ],
+      [
+        254,
+        256,
+        "      MINIO_ROOT_USER: ${MINIO_ACCESS_KEY:?run init_local.py}\n      MINIO_ROOT_PASSWORD: ${MINIO_SECRET_KEY:?run init_local.py}\n"
+      ],
+      [
+        267,
+        269,
+        "      - \"127.0.0.1:9000:9000\"\n"
+      ],
+      [
+        275,
+        276,
+        ""
+      ],
+      [
+        282,
+        282,
+        "      MINIO_ACCESS_KEY_ID: ${MINIO_ACCESS_KEY:?run init_local.py}\n      MINIO_SECRET_ACCESS_KEY: ${MINIO_SECRET_KEY:?run init_local.py}\n"
+      ],
+      [
+        292,
+        295,
+        ""
+      ],
+      [
+        304,
+        307,
+        ""
+      ],
+      [
+        308,
+        310,
+        "      - POSTGRES_USER=${POSTGRES_USER:?run init_local.py}\n      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:?run init_local.py}\n"
+      ],
+      [
+        315,
+        316,
+        "      test: [\"CMD-SHELL\", \"pg_isready -U ${POSTGRES_USER:?run init_local.py} -d ${POSTGRES_DB:-yuxi} || exit 1\"]\n"
+      ],
+      [
+        325,
+        328,
+        ""
+      ],
+      [
+        346,
+        347,
+        ""
+      ],
+      [
+        349,
+        353,
+        ""
+      ],
+      [
+        385,
+        386,
+        ""
+      ],
+      [
+        390,
+        392,
+        ""
+      ],
+      [
+        415,
+        416,
+        "    name: ${SANDBOX_DOCKER_NETWORK:-qualitypilot_app-network}\n"
+      ]
+    ],
+    "web/index.html": [
+      [
+        4,
+        5,
+        "    <link rel=\"icon\" href=\"/src/qualityPilot/mark.svg\">\n"
+      ],
+      [
+        6,
+        7,
+        "    <meta name=\"author\" content=\"xiaol1001\">\n    <title>QualityPilot · 质检助手</title>\n"
+      ]
+    ],
+    "web/src/components/AgentChatComponent.vue": [
+      [
+        142,
+        143,
+        "                <h1 class=\"qp-greeting-title\">\n                  <img src=\"../qualityPilot/mark.svg\" alt=\"\" />今天想讨论什么？\n                </h1>\n                <p>需要按型号查规程？打开\n                  <RouterLink to=\"/quality\">质检复核</RouterLink>。\n                </p>\n"
+      ],
+      [
+        185,
+        186,
+        "                <p class=\"note\">当前智能体 · {{ currentThreadAgentName }}　请核实重要信息</p>\n"
+      ],
+      [
+        640,
+        652,
+        ""
+      ]
+    ],
+    "web/src/components/SettingsModal.vue": [
+      [
+        77,
+        82,
+        "        <div v-if=\"showProfileCard\" class=\"settings-github-profile-card\">\n          <div class=\"github-profile-card-header\">\n            <div class=\"github-profile-card-badge\">\n              <CircleUser :size=\"12\" />\n              <span>QualityPilot 作者</span>\n"
+      ],
+      [
+        84,
+        87,
+        "              class=\"github-profile-card-close lucide-icon-btn\"\n              @click=\"dismissProfileCard\"\n              aria-label=\"关闭开发者主页卡片\"\n"
+      ],
+      [
+        91,
+        94,
+        "          <p class=\"github-profile-card-title\">@{{ githubUsername }}</p>\n          <p class=\"github-profile-card-description\">\n            QualityPilot 基于 KnowledgePilot 二次开发。\n"
+      ],
+      [
+        96,
+        98,
+        "            class=\"github-profile-card-link\"\n            :href=\"githubProfileUrl\"\n"
+      ],
+      [
+        101,
+        106,
+        "            <span>访问 GitHub 主页</span>\n"
+      ],
+      [
+        196,
+        196,
+        "import { githubProfileUrl, githubUsername } from '@/githubProfile'\n"
+      ],
+      [
+        203,
+        204,
+        ""
+      ],
+      [
+        231,
+        232,
+        "const showProfileCard = ref(true)\n"
+      ],
+      [
+        233,
+        235,
+        "const PROFILE_CARD_STORAGE_KEY = 'qualitypilot-github-profile-dismissed-v1'\n"
+      ],
+      [
+        261,
+        264,
+        "const dismissProfileCard = () => {\n  showProfileCard.value = false\n  localStorage.setItem(PROFILE_CARD_STORAGE_KEY, 'true')\n"
+      ],
+      [
+        267,
+        268,
+        "  showProfileCard.value = localStorage.getItem(PROFILE_CARD_STORAGE_KEY) !== 'true'\n"
+      ],
+      [
+        380,
+        381,
+        "  .settings-github-profile-card {\n"
+      ],
+      [
+        392,
+        393,
+        "  .github-profile-card-header {\n"
+      ],
+      [
+        399,
+        400,
+        "  .github-profile-card-badge {\n"
+      ],
+      [
+        413,
+        414,
+        "  .github-profile-card-close {\n"
+      ],
+      [
+        432,
+        433,
+        "  .github-profile-card-title {\n"
+      ],
+      [
+        440,
+        441,
+        "  .github-profile-card-description {\n"
+      ],
+      [
+        447,
+        448,
+        "  .github-profile-card-link {\n"
+      ],
+      [
+        455,
+        460,
+        ""
+      ]
+    ],
+    "web/src/layouts/AppLayout.vue": [
+      [
+        1,
+        2,
+        "import { githubProfileUrl, githubLabel, githubUsername } from '@/githubProfile'\nimport { ref, onMounted, onBeforeUnmount, computed, provide, watch } from 'vue'\n"
+      ],
+      [
+        5,
+        5,
+        "  ArrowUpRight,\n"
+      ],
+      [
+        44,
+        48,
+        ""
+      ],
+      [
+        57,
+        57,
+        "const qpNarrow = window.matchMedia('(max-width: 760px)')\nconst compactRail = ref(qpNarrow.matches)\nconst mobileOpen = ref(false)\nconst railClosed = computed(() => compactRail.value ? !mobileOpen.value : sidebarCollapsed.value)\nconst resizeRail = event => {\n  compactRail.value = event.matches\n  mobileOpen.value = false\n}\nonMounted(() => qpNarrow.addEventListener('change', resizeRail))\nonBeforeUnmount(() => qpNarrow.removeEventListener('change', resizeRail))\n"
+      ],
+      [
+        85,
+        100,
+        ""
+      ],
+      [
+        108,
+        109,
+        ""
+      ],
+      [
+        113,
+        113,
+        "watch(() => route.fullPath, () => { mobileOpen.value = false })\n"
+      ],
+      [
+        119,
+        123,
+        ""
+      ],
+      [
+        141,
+        141,
+        "  })\n\n  items.push({\n    name: '质检复核',\n    path: '/quality',\n    icon: ClipboardList,\n    activeIcon: ClipboardList\n"
+      ],
+      [
+        171,
+        172,
+        "const secondaryNavItems = computed(() => {\n  const rest = mainList.value.slice(1)\n  return [...rest.filter(x => x.path === '/quality'), ...rest.filter(x => x.path !== '/quality')]\n})\n"
+      ],
+      [
+        182,
+        183,
+        "  if (compactRail.value) mobileOpen.value = !collapsed\n  else sidebarCollapsed.value = collapsed\n"
+      ],
+      [
+        186,
+        187,
+        "  setSidebarCollapsed(!railClosed.value)\n"
+      ],
+      [
+        276,
+        278,
+        "  <div class=\"app-layout\" :class=\"{ 'sidebar-collapsed': railClosed }\">\n    <button v-if=\"compactRail && mobileOpen\" class=\"qp-shade\" aria-label=\"收起导航\" @click=\"setSidebarCollapsed(true)\" />\n    <div class=\"header\" @keydown.esc=\"setSidebarCollapsed(true)\">\n"
+      ],
+      [
+        279,
+        282,
+        "        <router-link v-if=\"!railClosed\" to=\"/\" class=\"brand-link\">\n          <img src=\"../qualityPilot/mark.svg\" alt=\"\" class=\"brand-avatar\" />\n          <span class=\"brand-name\">QualityPilot</span>\n"
+      ],
+      [
+        290,
+        291,
+        "          <img src=\"../qualityPilot/mark.svg\" alt=\"\" class=\"brand-avatar brand-avatar-image\" />\n"
+      ],
+      [
+        294,
+        295,
+        "          v-if=\"!railClosed\"\n"
+      ],
+      [
+        303,
+        304,
+        "      <div class=\"nav\" @click.capture=\"mobileOpen = false\">\n        <div class=\"rail-label\">导航</div>\n"
+      ],
+      [
+        312,
+        313,
+        "          <a-tooltip placement=\"right\" :open=\"railClosed ? undefined : false\">\n"
+      ],
+      [
+        331,
+        332,
+        "          <a-tooltip placement=\"right\" :open=\"railClosed ? undefined : false\">\n"
+      ],
+      [
+        348,
+        349,
+        "          <a-tooltip placement=\"right\" :open=\"railClosed ? undefined : false\">\n"
+      ],
+      [
+        360,
+        360,
+        "        <div id=\"qp-sidebar-samples\" v-show=\"!railClosed && route.path === '/quality'\" @click=\"mobileOpen = false\" />\n"
+      ],
+      [
+        361,
+        362,
+        "          v-if=\"!railClosed && route.path !== '/quality'\"\n"
+      ],
+      [
+        376,
+        379,
+        "          <a-tooltip placement=\"right\" :open=\"railClosed ? undefined : false\">\n            <template #title>{{ githubLabel }}</template>\n            <a\n              :href=\"githubProfileUrl\"\n              :aria-label=\"githubLabel\"\n              target=\"_blank\"\n              rel=\"noopener noreferrer\"\n              class=\"github-link\"\n            >\n"
+      ],
+      [
+        380,
+        384,
+        "              <span class=\"nav-text\">GitHub<small>作者 @{{ githubUsername }}</small></span>\n              <ArrowUpRight class=\"qp-external\" :size=\"16\" />\n"
+      ],
+      [
+        389,
+        390,
+        "          <UserInfoComponent :show-role=\"!railClosed\">\n"
+      ],
+      [
+        451,
+        475,
+        "<style scoped>\n.app-layout {\n  display:flex;height:100vh;height:100dvh;width:100%;min-width:var(--min-width);overflow:hidden;\n}\n#app-router-view {height:100%;flex:1 1 0;min-width:0;max-width:100%;overflow-y:auto}\n.header {\n  --rail-hover:var(--qp-hover);--rail-ink:var(--qp-fg);--rail-dim:var(--qp-secondary);\n  display:flex;flex-direction:column;align-items:stretch;flex:0 0 247px;width:247px;height:100%;\n  padding:20px 14px 12px;gap:17px;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;\n  scrollbar-color:var(--gray-300) transparent;background:var(--qp-rail);border-right:1px solid var(--qp-line);\n  color:var(--rail-ink);user-select:none;transition:width .16s ease, flex-basis .16s ease;\n}\n.sidebar-brand,.brand-link,.sidebar-toggle,.nav-item,.github-link,.header :deep(.user-task-center) {\n  display:flex;align-items:center\n}\n.sidebar-brand {flex:none;height:37px;gap:4px;padding:0 2px 0 4px}\n.brand-link {flex:1;min-width:0;gap:9px;color:var(--qp-fg);text-decoration:none;outline-offset:3px}\n.brand-avatar {width:33px;height:33px;flex:none}\n.brand-name {font-size:18px;font-weight:650;letter-spacing:-.65px;color:var(--qp-fg);white-space:nowrap}\n.sidebar-toggle,.brand-expand-button,.nav-item,.header :deep(.user-task-center) {\n  border:0;box-shadow:none;background:transparent;cursor:pointer;border-radius:9px;\n  font:inherit;transition:color .16s,background .16s;\n}\n.sidebar-toggle,.header :deep(.user-task-center) {width:29px;height:29px;justify-content:center;flex:none;color:var(--rail-dim);padding:0}\n.nav {display:flex;flex-direction:column;flex:none;gap:4px}\n.rail-label {font-size:12px;letter-spacing:0;color:var(--rail-dim);margin:3px 0 6px;padding-left:14px}\n.nav-item {\n  width:100%;padding:0 13px;gap:12px;height:41px;text-align:left;color:var(--rail-ink);\n  text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;\n}\n.nav-item .icon {width:18px;height:18px;flex:none}\n.nav-text {font-size:14px;font-weight:500;line-height:1.45;white-space:nowrap}\n.nav-item:hover,.sidebar-toggle:hover,.brand-expand-button:hover,.header :deep(.user-task-center:hover),\n.header :deep(.user-task-center.active) {background:var(--rail-hover);color:var(--qp-fg)}\n.nav-item.active {background:var(--qp-selected);color:var(--qp-fg)}\n.nav-item.active .nav-text {font-weight:620}\n.header :is(button,a):focus-visible {outline:2px solid var(--qp-ring);outline-offset:1px}\n.fill {flex:1 1 0;min-height:108px;overflow:auto;border-top:1px solid var(--qp-line);padding-top:14px;scrollbar-width:thin;scrollbar-color:var(--gray-300) transparent}\n.sidebar-conversations {\n  --main-5:var(--qp-rail);--gray-0:var(--qp-rail);--gray-50:var(--qp-hover);\n  height:100%;min-height:0;overflow:hidden;\n}\n.header :deep(.conversation-item.active) {background:var(--qp-selected);color:var(--qp-fg)}\n.header :deep(.conversation-item .more-btn) {color:var(--qp-secondary)}\n.header :deep(.history-label) {font-size:12px;color:var(--rail-dim)}\n.foo {flex:none;padding-top:6px;border-top:1px solid var(--qp-line)}\n.github.nav-item {height:51px;padding:0;margin:0 0 4px}\n.github-link {color:inherit;gap:11px;width:100%;height:100%;padding-inline:13px;text-decoration:none}\n.github-link .icon {font-size:19px;line-height:1}\n.github-link .nav-text {display:flex;flex-direction:column}\n.github-link small {display:block;color:var(--qp-secondary);font-size:12px}\n.qp-external {margin-left:auto;color:var(--qp-secondary)}\n.user-info.nav-item {height:43px;padding:0 7px}\n.user-info :deep(.user-info-component),.user-info :deep(.user-info-dropdown) {width:100%;min-width:0;color:var(--qp-fg)}\n.user-info :deep(.user-name) {font-size:14px;color:var(--qp-fg);flex:1 1 auto}\n.user-info :deep(.user-info-dropdown) {height:40px}\n.user-info :deep(.task-center-badge) {display:flex;color:inherit}\n.user-info :deep(.user-task-center .icon) {display:block;color:var(--qp-secondary)}\n.brand-expand-icon {display:none}\n.sidebar-collapsed .header {width:60px;flex-basis:60px;padding-inline:8px}\n.sidebar-collapsed .sidebar-brand,.sidebar-collapsed .nav-item,.sidebar-collapsed .github-link {\n  justify-content:center;padding-inline:0;gap:0\n}\n.sidebar-collapsed .brand-expand-button {height:39px;justify-content:center;gap:0;color:var(--qp-fg)}\n.brand-expand-button:is(:hover,:focus-visible) .brand-avatar-image {display:none}\n.brand-expand-button:is(:hover,:focus-visible) .brand-expand-icon {display:block}\n.sidebar-collapsed .fill {min-height:0;border:0}\n.sidebar-collapsed .nav-text,.sidebar-collapsed .qp-external,\n.sidebar-collapsed .rail-label,.sidebar-collapsed .header :deep(.user-info-actions) {display:none}\n.qp-shade {display:none}\n@media(max-height:790px){\n .header {gap:12px;padding-top:14px;padding-bottom:9px}\n .nav {gap:3px}.nav-item {height:36px}\n .fill {padding-top:11px}\n .github.nav-item {height:44px}\n .rail-label {margin-bottom:4px}\n}\n@media(max-width:760px) {\n .app-layout:not(.sidebar-collapsed) {padding-left:54px}\n .sidebar-collapsed .header {width:54px;flex-basis:54px;padding-inline:6px}\n .app-layout:not(.sidebar-collapsed) .header {position:absolute;inset:0 auto 0 0;z-index:1102;box-shadow:8px 0 25px #11111120}\n .qp-shade {position:absolute;inset:0;display:block;z-index:1101;background:#11111140;border:0}\n .sidebar-collapsed .qp-shade {display:none}\n}\n@media(prefers-reduced-motion:reduce) {.header,.nav-item {transition:none}}\n"
+      ],
+      [
+        476,
+        906,
+        ""
+      ]
+    ],
+    "web/src/main.js": [
+      [
+        10,
+        10,
+        "import '@/qualityPilot/theme.css'\n"
+      ]
+    ],
+    "web/src/router/index.js": [
+      [
+        59,
+        59,
+        "    },\n    {\n      path: '/quality',\n      name: 'quality-pilot',\n      component: AppLayout,\n      children: [{\n        path: '',\n        name: 'QualityPilotView',\n        component: () => import('../views/QualityPilotView.vue'),\n        meta: { keepAlive: false, requiresAuth: true }\n      }]\n"
+      ]
+    ],
+    "web/src/stores/info.js": [
+      [
+        22,
+        31,
+        "  const branding = computed(() => ({\n    ...(infoConfig.value.branding || {}),\n    name: 'QualityPilot',\n    title: 'QualityPilot',\n    subtitle: '质检规程助手',\n    subtitles: []\n  }))\n"
+      ]
+    ],
+    "web/src/stores/theme.js": [
+      [
+        13,
+        14,
+        "      colorPrimary: '#303030',\n"
+      ],
+      [
+        17,
+        18,
+        "      borderRadius: 10,\n"
+      ]
+    ],
+    "web/src/utils/kb_utils.js": [
+      [
+        19,
+        20,
+        "    milvus: 'QualityPilot',\n"
+      ]
+    ],
+    "web/src/views/CLIAuthAuthorizeView.vue": [
+      [
+        4,
+        5,
+        "        <p class=\"eyebrow\">QualityPilot CLI</p>\n"
+      ],
+      [
+        31,
+        32,
+        "              <dd>{{ session?.key_name || 'QualityPilot CLI' }}</dd>\n"
+      ]
+    ],
+    "web/src/views/LoginView.vue": [
+      [
+        19,
+        27,
+        "        <button class=\"brand-container\" type=\"button\" @click=\"goHome\" aria-label=\"返回 QualityPilot 首页\">\n          <img src=\"../qualityPilot/mark.svg\" class=\"brand-logo\" alt=\"\" />\n          <span class=\"brand-text\">QualityPilot</span>\n        </button>\n"
+      ],
+      [
+        33,
+        38,
+        ""
+      ],
+      [
+        44,
+        45,
+        "              <p v-else class=\"welcome-text\">登录 QualityPilot</p>\n              <p class=\"qp-intro\">按产品型号和缺陷码查找现行规程，核对复核表单、所需照片和流转要求，查看每条建议对应的原文。</p>\n"
+      ],
+      [
+        259,
+        260,
+        "        <a :href=\"githubProfileUrl\" target=\"_blank\" rel=\"noopener noreferrer\">{{ githubLabel }}</a>\n"
+      ],
+      [
+        261,
+        262,
+        "        <a href=\"https://sunrise927.github.io/KnowledgePilot/\" target=\"_blank\" rel=\"noopener noreferrer\">使用帮助</a>\n"
+      ],
+      [
+        264,
+        265,
+        "        QualityPilot · 作者 @{{ githubUsername }}\n"
+      ],
+      [
+        271,
+        271,
+        "import { githubProfileUrl, githubLabel, githubUsername } from '@/githubProfile'\n"
+      ],
+      [
+        293,
+        313,
+        "// 保留服务器配置的协议地址\n"
+      ],
+      [
+        770,
+        784,
+        ""
+      ],
+      [
+        1055,
+        1055,
+        "\n<style scoped>\n.qp-intro {font-size:14px; line-height:1.65; margin:10px auto 0; color:var(--qp-secondary, #666); max-width:26em; text-align:left}\n.login-view {\n  color:var(--qp-fg);font-family:var(--qp-font);background:var(--qp-canvas);\n  min-height:100vh;min-height:100dvh;display:flex;flex-direction:column\n}\n.login-view .login-navbar {position:relative;z-index:2;padding:0;background:transparent}\n.login-view .login-navbar .navbar-content {height:72px;max-width:none;padding-inline:clamp(21px,3vw,54px)}\n.login-view .brand-container {border:0;padding:0;background:none;color:var(--qp-fg);font-family:inherit}\n.login-view .brand-logo {width:32px;height:32px}\n.login-view .brand-text {font-weight:650;letter-spacing:-.55px;font-size:19px}\n.login-view .login-main {flex:1;padding:26px 22px;align-items:center}\n.login-view .login-card {width:370px;max-width:100%;height:auto;box-shadow:none;background:transparent;overflow:visible;border-radius:0;margin:0}\n.login-view .card-side.is-form {width:100%;padding:0}\n.login-view .form-wrapper {max-width:100%;gap:28px}\n.login-view .form-header {text-align:center}\n.login-view .form-header .welcome-text,.login-view .form-header .init-title {\n  margin:0;color:var(--qp-fg);font-size:27px;letter-spacing:-.4px;font-weight:630;line-height:1.45;text-transform:none\n}\n.login-view .form-header .init-title {font-size:21px}\n.login-view .login-form :deep(.ant-input-affix-wrapper),\n.login-view .login-form :deep(.ant-form-item-control-input-content > input.ant-input) {\n  min-height:48px;padding:10px 15px;border:1px solid var(--gray-300);border-radius:13px;\n  color:var(--qp-fg);background:var(--qp-canvas);box-shadow:none\n}\n.login-view .login-form :deep(.ant-input-affix-wrapper:focus-within) {border-color:var(--qp-fg)}\n.login-view .login-form :deep(.ant-input-affix-wrapper input) {background:transparent;color:var(--qp-fg)}\n.login-view .login-form :deep(.ant-btn-primary) {border-radius:32px;min-height:46px;font-weight:550}\n.login-view .page-footer {padding:20px 20px 26px}\n.login-view .copyright,.login-view .footer-links a {color:var(--qp-secondary)}\n.login-view .footer-links a:hover {color:var(--qp-fg)}\n.login-view .server-status-alert {position:relative}\n.login-view.has-alert {padding-top:0}\n@media(max-width:768px){.login-view .footer-links {gap:10px;flex-wrap:wrap}}\n\n</style>\n"
+      ]
+    ]
+  }
+}

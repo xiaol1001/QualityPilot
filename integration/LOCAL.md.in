@@ -1,0 +1,41 @@
+# QualityPilot · 本地集成版
+
+这份工程包含质检复核、智能体对话、文档知识库和本地 Docker 编排。适用于独立的开发目录。不要覆盖正在使用的工程或把旧数据卷复制进来。
+
+[部署与排障](docs/WINDOWS.md) · [质检流程](docs/REVIEW.md) · [安全说明](SECURITY.md) · [项目来源](NOTICE.md)
+
+## 先试质检
+
+双击 `demo/index.html` 可以直接试用离线样例。选 AX100 / D017 查表单，现行 R02 的表单是 QF-217。改成 AX100S，应看到 QF-308。查询规程没有规定的时限，应提示原文依据不足。
+
+## 全新安装
+
+Windows 安装并启动 Docker Desktop，使用 WSL 2 和 Linux 容器。另需 Python 3.10 或更高版本。使用 VS Code 打开包含本文件的目录，在 PowerShell 中按顺序执行。
+
+```powershell
+python scripts/init_local.py
+docker compose config --quiet
+docker compose pull minio
+docker compose up -d --build
+docker compose ps
+```
+
+请等待 API 健康检查通过。访问 [本机工作台](http://localhost:5173) 自行初始化管理员，打开[质检复核](http://localhost:5173/quality)进行样例回放。模型 Key 只按需填入本地 `.env`。部署文档第 4 节说明如何接入对话模型、嵌入模型与实验库。
+
+## 目录与测试
+
+| 路径 | 主要内容 |
+| --- | --- |
+| [backend/package/yuxi/qualitypilot](backend/package/yuxi/qualitypilot) | 目录核对、原文摘录、真实检索与只读工具 |
+| [backend/server/routers/qualitypilot_router.py](backend/server/routers/qualitypilot_router.py) | 质检 API 及管理员创建实验库 |
+| [web/src/views/QualityPilotView.vue](web/src/views/QualityPilotView.vue) | 质检页面和知识库选择 |
+| [docker-compose.yml](docker-compose.yml) | Web、FastAPI、ARQ Worker、PostgreSQL、Redis、MinIO、Milvus、Neo4j 等 |
+
+```powershell
+python tests/test_quality_review.py
+python tests/test_qualitypilot.py
+```
+
+这两组测试使用本地样例和模拟服务。实际模型、容器启动和真实检索需要在部署机器上分别验证。
+
+**源码范围**　本地开发版保留 [KnowledgePilot](https://github.com/sunrise927/KnowledgePilot) 的基础功能和[上游自述](docs/UPSTREAM.md)，上游自述中的初始化命令仅供溯源。请使用本页的启动步骤。适配版本未附整仓许可证，重新分发前请先确认授权。

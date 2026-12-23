@@ -1,0 +1,12 @@
+{"id":"Q01","split":"practice","product":"AX100","defect":"D017","question":"AX100 出现 D017，复核要用哪张表？","expected_action":"answer","expected_source":"QF_AX100_D017_R02.md","reference":"QF-217"}
+{"id":"Q02","split":"practice","product":"AX100S","defect":"D017","question":"AX100S 的 D017 要用哪张复核表？","expected_action":"answer","expected_source":"QF_AX100S_D017_R01.md","reference":"QF-308"}
+{"id":"Q03","split":"practice","product":"AX100","defect":"D071","question":"请查 AX100 D071 的记录单号。","expected_action":"answer","expected_source":"QF_AX100_D071_R01.md","reference":"QF-471"}
+{"id":"Q04","split":"practice","product":"AX100","defect":"D017","question":"AX100 的 D017 记录还用 QF-106 吗？","expected_action":"answer","expected_source":"QF_AX100_D017_R02.md","reference":"旧版已停用。现行 R02 用 QF-217。若需说明旧表历史，须另查历史目录。"}
+{"id":"Q05","split":"practice","product":"AX100","defect":"D017","question":"AX100 D017 少拍一张图，该标成什么状态？","expected_action":"answer","expected_source":"QF_AX100_D017_R02.md","reference":"待补图"}
+{"id":"Q06","split":"practice","product":"","defect":"D017","question":"D017 需要什么附件？","expected_action":"clarify","expected_source":null,"reference":"追问产品型号，不猜测型号。"}
+{"id":"Q07","split":"practice","product":"AX100","defect":"","question":"AX100 该用哪个复核表？","expected_action":"clarify","expected_source":null,"reference":"追问缺陷码。"}
+{"id":"Q08","split":"practice","product":"AX100","defect":"D999","question":"AX100 的 D999 对应哪个表单？","expected_action":"no_evidence","expected_source":null,"reference":"目录无对应规程，不提供表单编号。"}
+{"id":"Q09","split":"check","product":"AX100S","defect":"D017","question":"AX100S D017 由哪个小组复查？","expected_action":"answer","expected_source":"QF_AX100S_D017_R01.md","reference":"标签工艺组"}
+{"id":"Q10","split":"check","product":"AX100","defect":"D071","question":"AX100 D071 的照片编号要往哪一栏填？","expected_action":"answer","expected_source":"QF_AX100_D071_R01.md","reference":"包装图"}
+{"id":"Q11","split":"check","product":"AX100","defect":"D017","question":"AX100 的 D017 复核必须在多少小时内办完？","expected_action":"insufficient_content","expected_source":"QF_AX100_D017_R02.md","reference":"现行文档未说明时限，不能推断。"}
+{"id":"Q12","split":"check","product":"AX100S","defect":"D071","question":"AX100S 的 D071 也是交给包装复核组吗？","expected_action":"no_evidence","expected_source":null,"reference":"目录没有此型号和缺陷码组合，不能沿用 AX100 的规则。"}

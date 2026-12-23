@@ -1,0 +1,6 @@
+[
+  {"product":"AX100S", "defect":"D017", "revision":"R01", "status":"active",  "source":"QF_AX100S_D017_R01.md"},
+  {"product":"AX100",  "defect":"D017", "revision":"R01", "status":"retired", "source":"QF_AX100_D017_R01.md"},
+  {"product":"AX100",  "defect":"D017", "revision":"R02", "status":"active",  "source":"QF_AX100_D017_R02.md"},
+  {"product":"AX100",  "defect":"D071", "revision":"R01", "status":"active",  "source":"QF_AX100_D071_R01.md"}
+]
